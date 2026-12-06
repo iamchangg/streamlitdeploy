@@ -1,0 +1,10 @@
+yfinance
+pandas
+numpy
+matplotlib
+TA-Lib
+mplfinance
+streamlit
+plotly
+requests
+lxml
